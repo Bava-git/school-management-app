@@ -1,0 +1,66 @@
+/* Large desktops (above 1024px) */
+@media (max-width: 1200px) {}
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {}
+
+/* Small tablets and large phones (480px - 767px) */
+@media (max-width: 768px) {
+
+    body {
+        margin-left: 0px;
+        margin-bottom: 60px;
+    }
+
+    .leftSilter {
+        top: auto;
+        bottom: 0;
+        right: 0;
+        width: 100%;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        height: 60px;
+    }
+
+    .leftSilter-SubContainer {
+        display: flex;
+    }
+
+    .leftSilter:hover span {
+        display: none;
+    }
+
+    .leftSilter:hover {
+        width: 100%;
+    }
+
+    .leftSilter-Bns :hover {
+        color: rgb(255, 255, 255);
+    }
+
+    .SingleExamResult-td {
+        padding: 1rem 5rem !important;
+    }
+
+    .studentadd-field {
+        width: 300px !important;
+    }
+
+    .studentadd-ActionBnContainer {
+        width: 400px !important;
+    }
+
+}
+
+/* Mobile phones (below 480px) */
+@media (max-width: 480px) {}
+
+/* Between 768px to 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .SingleExamResult-td {
+        padding: 1rem 5rem !important;
+    }
+
+}

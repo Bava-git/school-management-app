@@ -1,0 +1,51 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin-left: 50px;
+    margin-top: 60px;
+}
+
+:root {
+    --blue-button-colour: lightblue;
+    --blue-button-hovercolour: rgb(130, 167, 179);
+    --button-secord-colour: rgb(52, 140, 254);
+    --button-secord-hovercolour: rgba(52, 59, 254, 0.534);
+}
+
+tr {
+    border: 1px solid lightblue;
+    font-size: 0.8em;
+}
+
+/* LoadingScreen --------------------------------------------------------------------------------- */
+
+.main-container {
+    flex: 1;
+    padding: 2.5rem 1rem;
+}
+
+.loadingScreenDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70dvh;
+    border: var(--green-border);
+    border-radius: 2em;
+}
+
+.loadingScreenDiv h1 {
+    color: var(--green-text-colour);
+}
+
+/* Page-404 --------------------------------------------------------------------------------- */
+
+.page404Div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80dvh;
+}
