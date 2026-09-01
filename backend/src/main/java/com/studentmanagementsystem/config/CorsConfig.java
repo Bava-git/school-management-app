@@ -17,7 +17,6 @@ public class CorsConfig {
 
     public CorsConfig(@Value("${app.cors.allowed-origins}") String allowedOrigins) {
         this.allowedOrigins = allowedOrigins;
-//        System.out.println("CORS allowed origins loaded: " + allowedOrigins);
     }
 
     @Bean
